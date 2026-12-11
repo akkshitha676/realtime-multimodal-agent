@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 300" role="img" aria-labelledby="title desc">
+  <title id="title">Real-Time Multimodal Voice Agent architecture</title>
+  <desc id="desc">Chrome captures microphone and camera input and speaks streamed audio. FastAPI relays media and control through bounded state to Gemini Live.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse">
+      <path d="M0 0L7 3.5L0 7Z" fill="#397174"/>
+    </marker>
+  </defs>
+  <rect width="710" height="300" rx="12" fill="#f3f7f9"/>
+  <g font-family="Arial, sans-serif" fill="#102940">
+    <g fill="#fff" stroke="#b6cad4">
+      <rect x="15" y="36" width="205" height="240" rx="10"/>
+      <rect x="254" y="36" width="203" height="240" rx="10"/>
+      <rect x="491" y="36" width="204" height="240" rx="10"/>
+    </g>
+    <g font-weight="700" font-size="17">
+      <text x="29" y="64">01  Browser</text>
+      <text x="268" y="64">02  FastAPI relay</text>
+      <text x="505" y="64">03  Gemini Live</text>
+    </g>
+    <g fill="#e8f3f2">
+      <rect x="28" y="83" width="178" height="46" rx="5"/>
+      <rect x="28" y="143" width="178" height="46" rx="5"/>
+      <rect x="28" y="203" width="178" height="46" rx="5"/>
+      <rect x="267" y="83" width="177" height="46" rx="5"/>
+      <rect x="267" y="143" width="177" height="46" rx="5"/>
+      <rect x="267" y="203" width="177" height="46" rx="5"/>
+      <rect x="505" y="83" width="177" height="46" rx="5"/>
+      <rect x="505" y="143" width="177" height="46" rx="5"/>
+      <rect x="505" y="203" width="177" height="46" rx="5"/>
+    </g>
+    <g font-size="13">
+      <text x="39" y="102">Microphone + AudioWorklet<tspan x="39" dy="16">PCM16 and echo evidence</tspan></text>
+      <text x="39" y="162">Webcam + grayscale filter<tspan x="39" dy="16">Scene and refresh JPEGs</tspan></text>
+      <text x="39" y="222">Web Audio playback<tspan x="39" dy="16">Transcript and metrics</tspan></text>
+      <text x="279" y="102">Audio credits + VAD<tspan x="279" dy="16">Manual turn boundaries</tspan></text>
+      <text x="279" y="162">Two replaceable frame slots<tspan x="279" dy="16">Freshness and rate limits</tspan></text>
+      <text x="279" y="222">Priority control + audio relay<tspan x="279" dy="16">Per-session state</tspan></text>
+      <text x="517" y="102">Realtime audio input<tspan x="517" dy="16">16 kHz mono PCM</tspan></text>
+      <text x="517" y="162">Realtime video input<tspan x="517" dy="16">JPEG scene context</tspan></text>
+      <text x="517" y="222">Native 24 kHz speech<tspan x="517" dy="16">Transcripts + turn events</tspan></text>
+    </g>
+    <g fill="#2a5b61" font-size="11" font-weight="700" text-anchor="middle">
+      <text x="237" y="24">WebSocket</text><text x="474" y="24">SDK WebSocket</text>
+    </g>
+  </g>
+  <g stroke="#397174" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M220 105H251"/><path d="M457 105H488"/>
+    <path d="M220 166H251"/><path d="M457 166H488"/>
+    <path d="M254 226H223"/><path d="M491 226H460"/>
+  </g>
+</svg>

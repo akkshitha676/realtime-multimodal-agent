@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 2,
+  "mode": "mock",
+  "provider": "mock",
+  "model": null,
+  "startedAt": "2026-12-11T16:35:58.921Z",
+  "turns": {
+    "mock_user_eac7aad0982d4708bc485d326afd469b": {
+      "response_id": "mock_response_fb1fb68c0310452aba193825236575ac",
+      "inference_ms": 0.530800003616605,
+      "dispatch_ms": 0.5795999968540855,
+      "playback_ms": 67.76499999701991,
+      "ttfab_ms": 254.4333333348236,
+      "vad_ms": 253.4333333348236,
+      "speech_end_source": "local_voiced_packet"
+    },
+    "mock_user_306f9a6f083c4eeb99e4b670dda6a6f8": {
+      "response_id": "mock_response_db08f30562374389a691492f56ca75ce",
+      "inference_ms": 0.4076999975950457,
+      "dispatch_ms": 0.9088000006158836,
+      "playback_ms": 66.06133332886293,
+      "ttfab_ms": 273.70000000298023,
+      "vad_ms": 271.70000000298023,
+      "speech_end_source": "local_voiced_packet"
+    }
+  },
+  "interruptions": {
+    "mock_response_fb1fb68c0310452aba193825236575ac": {
+      "detector": "local_vad",
+      "local_stop_ms": 54.20000000298023,
+      "local_estimated_audible_stop_ms": 102.4083333318431,
+      "played_ms": 600,
+      "upstream_ms": 0.5479999963426962,
+      "upstream_ack_ms": 0.4627999951480888
+    }
+  },
+  "frames": {
+    "captured": 27,
+    "accepted": 2,
+    "rejected": 25,
+    "jpegBytes": 2234,
+    "wireBytes": 3133,
+    "baselineRawBytes": 4665600,
+    "baselinePixels": 1555200,
+    "encodedPixels": 115200,
+    "probePixels": 34992
+  },
+  "modelFrames": 2,
+  "endedAt": "2026-12-11T16:36:03.564Z",
+  "exportedAt": "2026-12-11T16:36:03.618Z",
+  "latency": {
+    "ttfab_ms": {
+      "count": 2,
+      "mean": 264.0666666689019,
+      "median": 264.0666666689019,
+      "p95": 273.70000000298023
+    },
+    "vad_ms": {
+      "count": 2,
+      "mean": 262.5666666689019,
+      "median": 262.5666666689019,
+      "p95": 271.70000000298023
+    },
+    "inference_ms": {
+      "count": 2,
+      "mean": 0.46925000060582533,
+      "median": 0.46925000060582533,
+      "p95": 0.530800003616605
+    },
+    "dispatch_ms": {
+      "count": 2,
+      "mean": 0.7441999987349845,
+      "median": 0.7441999987349845,
+      "p95": 0.9088000006158836
+    },
+    "playback_ms": {
+      "count": 2,
+      "mean": 66.91316666294142,
+      "median": 66.91316666294142,
+      "p95": 67.76499999701991
+    },
+    "local_stop_ms": {
+      "count": 1,
+      "mean": 54.20000000298023,
+      "median": 54.20000000298023,
+      "p95": 54.20000000298023
+    },
+    "local_estimated_audible_stop_ms": {
+      "count": 1,
+      "mean": 102.4083333318431,
+      "median": 102.4083333318431,
+      "p95": 102.4083333318431
+    },
+    "upstream_ms": {
+      "count": 1,
+      "mean": 0.5479999963426962,
+      "median": 0.5479999963426962,
+      "p95": 0.5479999963426962
+    },
+    "upstream_ack_ms": {
+      "count": 1,
+      "mean": 0.4627999951480888,
+      "median": 0.4627999951480888,
+      "p95": 0.4627999951480888
+    }
+  },
+  "savings": {
+    "frame_reduction_pct": 92.5925925925926,
+    "browser_visual_payload_vs_rgb_pct": 99.93284893689986,
+    "browser_pixel_work_proxy_pct": 90.3425925925926,
+    "model_frames_vs_all_samples_pct": 92.5925925925926
+  }
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111716">
+  <title>Realtime Voice Agent</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/dashboard.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="identity"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><h1>Realtime Voice Agent</h1></div>
+      <span id="connection" class="pill" role="status" data-state="idle">Offline</span>
+    </header>
+    <div class="toolbar">
+      <div><span id="mode">Checking configuration</span><p id="notice" role="status">Enable your microphone and camera to start a conversation.</p></div>
+      <div class="actions"><button id="start" disabled>Start session</button><button id="stop" class="secondary" disabled>Stop session</button></div>
+    </div>
+    <div class="dashboard">
+      <section class="panel camera">
+        <div class="panel-head"><h2>Camera</h2><span id="camera-state">Off</span></div>
+        <div class="view">
+          <video id="preview" autoplay muted playsinline aria-label="Live webcam preview"></video>
+          <div id="placeholder"><span aria-hidden="true">◉</span>Camera preview</div>
+        </div>
+        <div class="activity">
+          <span id="listening" class="pill" data-state="idle">Listening</span>
+          <span id="speaking" class="pill" data-state="idle">Agent speaking</span>
+        </div>
+        <div class="microphone">
+          <label for="microphone-device">Microphone</label>
+          <select id="microphone-device"><option value="">System default</option></select>
+          <meter id="microphone-level" min="0" max="1" value="0" aria-label="Microphone input level"></meter>
+          <span id="microphone-info">Off</span>
+        </div>
+      </section>
+      <section class="panel conversation">
+        <div class="panel-head"><h2>Conversation</h2></div>
+        <div id="transcript" role="log" aria-label="Conversation transcript"><p class="empty">Transcripts appear here as you speak.</p></div>
+      </section>
+    </div>
+    <section class="panel telemetry">
+      <div class="panel-head"><h2>Session metrics</h2><button id="export" class="secondary" disabled>Export benchmark JSON</button></div>
+      <dl>
+        <div><dt>Captured</dt><dd id="captured">0</dd></div>
+        <div><dt>Accepted</dt><dd id="accepted">0</dd></div>
+        <div><dt>Rejected</dt><dd id="rejected">0</dd></div>
+        <div><dt>Frame reduction</dt><dd id="reduction">-</dd></div>
+        <div><dt>TTFAB</dt><dd id="ttfab">-</dd></div>
+        <div><dt>Local barge-in</dt><dd id="local">-</dd></div>
+        <div><dt>Upstream cancel</dt><dd id="upstream">-</dd></div>
+      </dl>
+    </section>
+  </main>
+</body>
+</html>

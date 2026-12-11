@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 154" role="img" aria-labelledby="title">
+  <title id="title">Local playback cutoff and upstream acknowledgement are independent</title>
+  <defs>
+    <marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5L0 7Z" fill="#397174"/>
+    </marker>
+  </defs>
+  <rect width="710" height="154" rx="10" fill="#f3f7f9"/>
+  <g fill="#fff" stroke="#b6cad4">
+    <rect x="16" y="50" width="171" height="54" rx="7"/>
+    <rect x="247" y="17" width="198" height="51" rx="7"/>
+    <rect x="247" y="84" width="198" height="51" rx="7"/>
+    <rect x="500" y="84" width="194" height="51" rx="7"/>
+  </g>
+  <g stroke="#397174" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M187 76H215V43H244"/><path d="M187 76H215V110H244"/><path d="M445 110H497"/>
+  </g>
+  <g fill="#102940" font-family="Arial, sans-serif" font-size="13">
+    <text x="29" y="72" font-weight="700">Sustained user speech</text><text x="29" y="90">Playback echo screened</text>
+    <text x="259" y="37" font-weight="700">Local cutoff</text><text x="259" y="54">Stop sources; discard stale PCM</text>
+    <text x="259" y="105" font-weight="700">Relay sends ActivityStart</text><text x="259" y="122">If Gemini is still generating</text>
+    <text x="512" y="105" font-weight="700">Provider acknowledgement</text><text x="512" y="122">Gemini reports interruption</text>
+  </g>
+</svg>

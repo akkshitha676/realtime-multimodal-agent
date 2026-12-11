@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 2,
+  "mode": "live",
+  "provider": "gemini",
+  "model": "gemini-3.8-live",
+  "startedAt": "2026-12-11T17:40:10.844Z",
+  "turns": {
+    "gem_user_a252c3b0140b44c09df51411aa1acbe7": {
+      "response_id": "gem_response_e16c4b2e378442d5a9e13340892acde2",
+      "inference_ms": 1296.4793999999529,
+      "dispatch_ms": 0.014800003555137664,
+      "playback_ms": 61.39566666666633,
+      "ttfab_ms": 1800.333333333333,
+      "vad_ms": 502.7333333318429,
+      "speech_end_source": "local_voiced_packet",
+      "estimated_speech_end_session_ms": 4180.266666668157,
+      "capture_packet_ms": 20,
+      "capture_delivery_ms": 1.3333333333330302,
+      "local_vad_ms": 241.03333333631326,
+      "server_vad_audio_ms": 500,
+      "endpoint_audio_queue_ms": 0.03189999551977962,
+      "endpoint_audio_processing_ms": 0.5971999999019317,
+      "activity_end_send_ms": 0.3919000009773299,
+      "speech_end_audio_offset_ms": 4200,
+      "backend_to_browser_ms": 1.877700001001358,
+      "backend_audio_delivery_ms": 0.052000001072883606,
+      "capture_to_backend_ms": 1.907733326156631,
+      "clock_rtt_ms": 0.3999999985098839
+    },
+    "gem_user_6907cbf312bc464a829dcc9412d36483": {
+      "response_id": "gem_response_1a5ad62c1fd1445e8dc411875087fc4e",
+      "inference_ms": 1032.2350000060396,
+      "dispatch_ms": 0.06289999873843044,
+      "playback_ms": 61.29266666518015,
+      "ttfab_ms": 1538.6000000014901,
+      "vad_ms": 508.20000000298023,
+      "speech_end_source": "local_voiced_packet",
+      "estimated_speech_end_session_ms": 9481.60000000149,
+      "capture_packet_ms": 20,
+      "capture_delivery_ms": 0,
+      "local_vad_ms": 239.70000000298023,
+      "server_vad_audio_ms": 500,
+      "endpoint_audio_queue_ms": 0.15249999705702066,
+      "endpoint_audio_processing_ms": 2.9767000014544465,
+      "activity_end_send_ms": 0.7801000028848648,
+      "speech_end_audio_offset_ms": 9500,
+      "backend_to_browser_ms": 0.5034000054001808,
+      "backend_audio_delivery_ms": 0.06480000168085098,
+      "capture_to_backend_ms": 0.5457999929785728,
+      "clock_rtt_ms": 0.3999999985098839
+    }
+  },
+  "interruptions": {
+    "gem_response_e16c4b2e378442d5a9e13340892acde2": {
+      "detector": "local_vad",
+      "local_stop_ms": 81.73333333184382,
+      "local_estimated_audible_stop_ms": 132.58333333631344,
+      "played_ms": 1080
+    }
+  },
+  "frames": {
+    "captured": 118,
+    "accepted": 8,
+    "rejected": 110,
+    "jpegBytes": 8936,
+    "wireBytes": 12536,
+    "baselineRawBytes": 20390400,
+    "baselinePixels": 6796800,
+    "encodedPixels": 460800,
+    "probePixels": 152928
+  },
+  "modelFrames": 6,
+  "playback_events": [
+    {
+      "response_id": "gem_response_e16c4b2e378442d5a9e13340892acde2",
+      "reason": "local_vad",
+      "played_ms": 1080
+    }
+  ],
+  "capture": {
+    "context_rate_hz": 48000,
+    "packet_rate_hz": 16000,
+    "device_rate_hz": 48000,
+    "echo_cancellation": null,
+    "noise_suppression": null,
+    "auto_gain_control": null,
+    "packets": 745,
+    "near_clip_packets": 0,
+    "peak": 0.9506142139434814,
+    "playback_packets": 255,
+    "playback_rms_peak": 0.2877416457801175,
+    "echo_rejected_packets": 11,
+    "sent_packets": 742,
+    "acknowledged_packets": 740
+  },
+  "config": {
+    "vad_mode": "manual",
+    "silence_ms": 500,
+    "chunk_ms": 20
+  },
+  "endedAt": "2026-12-11T17:40:26.749Z",
+  "exportedAt": "2026-12-11T17:40:26.792Z",
+  "latency": {
+    "ttfab_ms": {
+      "count": 2,
+      "mean": 1669.4666666674116,
+      "min": 1538.6000000014901,
+      "max": 1800.333333333333,
+      "median": 1669.4666666674116,
+      "p95": 1800.333333333333,
+      "below_500_pct": 0
+    },
+    "vad_ms": {
+      "count": 2,
+      "mean": 505.4666666674116,
+      "min": 502.7333333318429,
+      "max": 508.20000000298023,
+      "median": 505.4666666674116,
+      "p95": 508.20000000298023
+    },
+    "inference_ms": {
+      "count": 2,
+      "mean": 1164.3572000029963,
+      "min": 1032.2350000060396,
+      "max": 1296.4793999999529,
+      "median": 1164.3572000029963,
+      "p95": 1296.4793999999529
+    },
+    "dispatch_ms": {
+      "count": 2,
+      "mean": 0.03885000114678405,
+      "min": 0.014800003555137664,
+      "max": 0.06289999873843044,
+      "median": 0.03885000114678405,
+      "p95": 0.06289999873843044
+    },
+    "playback_ms": {
+      "count": 2,
+      "mean": 61.34416666592324,
+      "min": 61.29266666518015,
+      "max": 61.39566666666633,
+      "median": 61.34416666592324,
+      "p95": 61.39566666666633
+    },
+    "capture_delivery_ms": {
+      "count": 2,
+      "mean": 0.6666666666665151,
+      "min": 0,
+      "max": 1.3333333333330302,
+      "median": 0.6666666666665151,
+      "p95": 1.3333333333330302
+    },
+    "capture_to_backend_ms": {
+      "count": 2,
+      "mean": 1.226766659567602,
+      "min": 0.5457999929785728,
+      "max": 1.907733326156631,
+      "median": 1.226766659567602,
+      "p95": 1.907733326156631
+    },
+    "local_vad_ms": {
+      "count": 2,
+      "mean": 240.36666666964675,
+      "min": 239.70000000298023,
+      "max": 241.03333333631326,
+      "median": 240.36666666964675,
+      "p95": 241.03333333631326
+    },
+    "server_vad_audio_ms": {
+      "count": 2,
+      "mean": 500,
+      "min": 500,
+      "max": 500,
+      "median": 500,
+      "p95": 500
+    },
+    "endpoint_audio_queue_ms": {
+      "count": 2,
+      "mean": 0.09219999628840014,
+      "min": 0.03189999551977962,
+      "max": 0.15249999705702066,
+      "median": 0.09219999628840014,
+      "p95": 0.15249999705702066
+    },
+    "endpoint_audio_processing_ms": {
+      "count": 2,
+      "mean": 1.786950000678189,
+      "min": 0.5971999999019317,
+      "max": 2.9767000014544465,
+      "median": 1.786950000678189,
+      "p95": 2.9767000014544465
+    },
+    "activity_end_send_ms": {
+      "count": 2,
+      "mean": 0.5860000019310974,
+      "min": 0.3919000009773299,
+      "max": 0.7801000028848648,
+      "median": 0.5860000019310974,
+      "p95": 0.7801000028848648
+    },
+    "backend_audio_delivery_ms": {
+      "count": 2,
+      "mean": 0.058400001376867294,
+      "min": 0.052000001072883606,
+      "max": 0.06480000168085098,
+      "median": 0.058400001376867294,
+      "p95": 0.06480000168085098
+    },
+    "backend_to_browser_ms": {
+      "count": 2,
+      "mean": 1.1905500032007694,
+      "min": 0.5034000054001808,
+      "max": 1.877700001001358,
+      "median": 1.1905500032007694,
+      "p95": 1.877700001001358
+    },
+    "clock_rtt_ms": {
+      "count": 2,
+      "mean": 0.3999999985098839,
+      "min": 0.3999999985098839,
+      "max": 0.3999999985098839,
+      "median": 0.3999999985098839,
+      "p95": 0.3999999985098839
+    },
+    "local_stop_ms": {
+      "count": 1,
+      "mean": 81.73333333184382,
+      "min": 81.73333333184382,
+      "max": 81.73333333184382,
+      "median": 81.73333333184382,
+      "p95": 81.73333333184382
+    },
+    "local_estimated_audible_stop_ms": {
+      "count": 1,
+      "mean": 132.58333333631344,
+      "min": 132.58333333631344,
+      "max": 132.58333333631344,
+      "median": 132.58333333631344,
+      "p95": 132.58333333631344
+    },
+    "upstream_ms": {
+      "count": 0,
+      "mean": null,
+      "median": null,
+      "p95": null
+    },
+    "upstream_ack_ms": {
+      "count": 0,
+      "mean": null,
+      "median": null,
+      "p95": null
+    }
+  },
+  "savings": {
+    "frame_reduction_pct": 93.22033898305084,
+    "browser_visual_payload_vs_rgb_pct": 99.9385200878845,
+    "browser_pixel_work_proxy_pct": 90.97033898305085,
+    "model_frames_vs_all_samples_pct": 94.91525423728814
+  }
+}

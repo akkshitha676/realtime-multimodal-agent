@@ -1,0 +1,291 @@
+{
+  "provider": "gemini",
+  "mode": "live",
+  "source": "paced Windows speech PCM, direct SDK",
+  "cases": [
+    {
+      "model": "gemini-3.8-live",
+      "vad": "manual",
+      "silence_ms": 180,
+      "chunk_ms": 20,
+      "prefix_ms": 160,
+      "end_sensitivity": "local",
+      "samples": [
+        {
+          "ttfab_ms": 1125.0383000005968,
+          "provider_ms": 932.869500000379,
+          "premature": false
+        },
+        {
+          "ttfab_ms": 1021.6577000028337,
+          "provider_ms": 836.4775000009104,
+          "premature": false
+        }
+      ],
+      "ttfab_ms": {
+        "count": 2,
+        "min": 1021.6577000028337,
+        "max": 1125.0383000005968,
+        "mean": 1073.3480000017153,
+        "median": 1073.3480000017153,
+        "p95": 1125.0383000005968,
+        "below_500_pct": 0.0
+      }
+    },
+    {
+      "model": "gemini-3.8-live",
+      "vad": "manual",
+      "silence_ms": 100,
+      "chunk_ms": 20,
+      "prefix_ms": 160,
+      "end_sensitivity": "local",
+      "samples": [
+        {
+          "ttfab_ms": 1004.1348999948241,
+          "provider_ms": 888.6226999966311,
+          "premature": false
+        },
+        {
+          "ttfab_ms": 940.8455999946455,
+          "provider_ms": 839.3636999971932,
+          "premature": false
+        }
+      ],
+      "ttfab_ms": {
+        "count": 2,
+        "min": 940.8455999946455,
+        "max": 1004.1348999948241,
+        "mean": 972.4902499947348,
+        "median": 972.4902499947348,
+        "p95": 1004.1348999948241,
+        "below_500_pct": 0.0
+      }
+    },
+    {
+      "model": "gemini-3.8-live",
+      "vad": "manual",
+      "silence_ms": 150,
+      "chunk_ms": 20,
+      "prefix_ms": 160,
+      "end_sensitivity": "local",
+      "samples": [
+        {
+          "ttfab_ms": 951.0948000024655,
+          "provider_ms": 784.9032000012812,
+          "premature": false
+        },
+        {
+          "ttfab_ms": 962.8891000029398,
+          "provider_ms": 786.5480999971624,
+          "premature": false
+        }
+      ],
+      "ttfab_ms": {
+        "count": 2,
+        "min": 951.0948000024655,
+        "max": 962.8891000029398,
+        "mean": 956.9919500027027,
+        "median": 956.9919500027027,
+        "p95": 962.8891000029398,
+        "below_500_pct": 0.0
+      }
+    },
+    {
+      "model": "gemini-3.8-live",
+      "vad": "manual",
+      "silence_ms": 200,
+      "chunk_ms": 20,
+      "prefix_ms": 160,
+      "end_sensitivity": "local",
+      "samples": [
+        {
+          "ttfab_ms": 976.5920999925584,
+          "provider_ms": 773.4089999939897,
+          "premature": false
+        },
+        {
+          "ttfab_ms": 1116.3519000037923,
+          "provider_ms": 900.7425000017975,
+          "premature": false
+        }
+      ],
+      "ttfab_ms": {
+        "count": 2,
+        "min": 976.5920999925584,
+        "max": 1116.3519000037923,
+        "mean": 1046.4719999981753,
+        "median": 1046.4719999981753,
+        "p95": 1116.3519000037923,
+        "below_500_pct": 0.0
+      }
+    },
+    {
+      "model": "gemini-3.8-live",
+      "vad": "manual",
+      "silence_ms": 300,
+      "chunk_ms": 20,
+      "prefix_ms": 160,
+      "end_sensitivity": "local",
+      "samples": [
+        {
+          "ttfab_ms": 1261.5984999938519,
+          "provider_ms": 952.230499999132,
+          "premature": false
+        },
+        {
+          "ttfab_ms": 1124.3309999990743,
+          "provider_ms": 823.0390000026091,
+          "premature": false
+        }
+      ],
+      "ttfab_ms": {
+        "count": 2,
+        "min": 1124.3309999990743,
+        "max": 1261.5984999938519,
+        "mean": 1192.964749996463,
+        "median": 1192.964749996463,
+        "p95": 1261.5984999938519,
+        "below_500_pct": 0.0
+      }
+    },
+    {
+      "model": "gemini-3.8-live",
+      "vad": "manual",
+      "silence_ms": 180,
+      "chunk_ms": 40,
+      "prefix_ms": 160,
+      "end_sensitivity": "local",
+      "samples": [
+        {
+          "ttfab_ms": 932.4369999958435,
+          "provider_ms": 747.7601999999024,
+          "premature": false
+        },
+        {
+          "ttfab_ms": 1074.2154999970808,
+          "provider_ms": 884.7275999942212,
+          "premature": false
+        }
+      ],
+      "ttfab_ms": {
+        "count": 2,
+        "min": 932.4369999958435,
+        "max": 1074.2154999970808,
+        "mean": 1003.3262499964621,
+        "median": 1003.3262499964621,
+        "p95": 1074.2154999970808,
+        "below_500_pct": 0.0
+      }
+    },
+    {
+      "model": "gemini-4-live",
+      "vad": "manual",
+      "silence_ms": 180,
+      "chunk_ms": 20,
+      "prefix_ms": 160,
+      "end_sensitivity": "local",
+      "samples": [
+        {
+          "ttfab_ms": 817.9714999932912,
+          "provider_ms": 626.1828999995487,
+          "premature": false
+        },
+        {
+          "ttfab_ms": 820.0633999949787,
+          "provider_ms": 632.9234000004362,
+          "premature": false
+        }
+      ],
+      "ttfab_ms": {
+        "count": 2,
+        "min": 817.9714999932912,
+        "max": 820.0633999949787,
+        "mean": 819.017449994135,
+        "median": 819.017449994135,
+        "p95": 820.0633999949787,
+        "below_500_pct": 0.0
+      }
+    },
+    {
+      "model": "gemini-3.8-live",
+      "vad": "automatic",
+      "silence_ms": 100,
+      "chunk_ms": 20,
+      "prefix_ms": 20,
+      "end_sensitivity": "LOW",
+      "samples": [],
+      "error": "TimeoutError",
+      "ttfab_ms": {
+        "count": 0
+      }
+    },
+    {
+      "model": "gemini-3.8-live",
+      "vad": "automatic",
+      "silence_ms": 150,
+      "chunk_ms": 20,
+      "prefix_ms": 20,
+      "end_sensitivity": "LOW",
+      "samples": [],
+      "error": "TimeoutError",
+      "ttfab_ms": {
+        "count": 0
+      }
+    },
+    {
+      "model": "gemini-3.8-live",
+      "vad": "automatic",
+      "silence_ms": 200,
+      "chunk_ms": 20,
+      "prefix_ms": 20,
+      "end_sensitivity": "LOW",
+      "samples": [],
+      "error": "TimeoutError",
+      "ttfab_ms": {
+        "count": 0
+      }
+    },
+    {
+      "model": "gemini-3.8-live",
+      "vad": "automatic",
+      "silence_ms": 300,
+      "chunk_ms": 20,
+      "prefix_ms": 20,
+      "end_sensitivity": "LOW",
+      "samples": [],
+      "error": "TimeoutError",
+      "ttfab_ms": {
+        "count": 0
+      }
+    },
+    {
+      "model": "gemini-3.8-live",
+      "vad": "automatic",
+      "silence_ms": 150,
+      "chunk_ms": 40,
+      "prefix_ms": 100,
+      "end_sensitivity": "HIGH",
+      "samples": [
+        {
+          "ttfab_ms": 1368.9207999923383,
+          "provider_ms": null,
+          "premature": false
+        },
+        {
+          "ttfab_ms": 1177.5519000002532,
+          "provider_ms": null,
+          "premature": false
+        }
+      ],
+      "ttfab_ms": {
+        "count": 2,
+        "min": 1177.5519000002532,
+        "max": 1368.9207999923383,
+        "mean": 1273.2363499962958,
+        "median": 1273.2363499962958,
+        "p95": 1368.9207999923383,
+        "below_500_pct": 0.0
+      }
+    }
+  ]
+}
